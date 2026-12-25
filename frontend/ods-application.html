@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ODS Application Portal | Vignan University</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/student.css"><link rel="stylesheet" href="css/responsive.css">
+<script src="js/main.js" defer></script><script src="js/application.js" defer></script></head>
+<body data-stage="2"><header class="topbar">
+    <div class="topbar-inner">
+      <div class="service-brand"><span class="brand-mark" aria-hidden="true">V</span><span>VIGNAN UNIVERSITY <small>Student Services</small></span></div>
+      <nav class="student-nav"><a class="admin-link" href="dashboard.html">Dashboard</a><button class="nav-logout" id="student-logout" type="button">Sign out</button></nav></div>
+  </header>
+
+  
+<main class="app-shell"><section class="identity" aria-labelledby="portal-title">
+      <img class="university-logo" src="assets/vignan-logo.png" alt="Vignan's Foundation for Science, Technology and Research university logo">
+      <h1 id="portal-title">On-Duty (ODS) Application Portal</h1>
+      <p>Student ODS Registration and Application System</p>
+    </section>
+
+    <nav class="progress-card" aria-label="Application progress">
+      <div class="progress-meta"><span>Application progress</span><strong id="progress-text">Step 3 of 4</strong></div>
+      <ol class="steps">
+        <li class="step done"><span class="step-circle">✓</span><span class="step-name">Student Dashboard</span></li>
+        <li class="step done"><span class="step-circle">✓</span><span class="step-name">Student Verification</span></li>
+        <li class="step active" aria-current="step"><span class="step-circle">3</span><span class="step-name">ODS Application</span></li>
+        <li class="step"><span class="step-circle">4</span><span class="step-name">Submission Complete</span></li>
+      </ol>
+    </nav>
+
+    <div class="dashboard"><div><section class="form-card"><form id="application-form" class="stage" novalidate>
+          <div class="section-heading">
+            <div class="section-icon" aria-hidden="true"><svg viewbox="0 0 24 24"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10Zm0 0v7h7M8 14h8M8 17h5"></path></svg></div>
+            <div><h2 tabindex="-1">ODS Application Details</h2><p>Provide supporting evidence and your requested ODS dates.</p></div>
+          </div>
+          <div class="fields">
+            <div class="field">
+              <label for="certificate">Upload Certificate <span class="required">*</span></label>
+              <div class="upload-box" id="upload-box">
+                <svg class="upload-icon" viewbox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5M4 15v5h16v-5"></path></svg>
+                <strong>Choose a certificate image</strong>
+                <span class="hint">JPG, JPEG or PNG · Maximum 500 KB</span>
+                <input type="file" id="certificate" name="certificate" accept=".jpg,.jpeg,.png,image/jpeg,image/png" required aria-describedby="certificate-error">
+                <label for="certificate" class="button secondary file-button">Browse files</label>
+              </div>
+              <div id="file-preview" class="file-preview" hidden>
+                <img id="certificate-image" alt="Selected certificate preview">
+                <div class="file-details"><strong id="file-name"></strong><span class="hint" id="file-size"></span></div>
+                <button id="remove-file" class="text-button" type="button">Remove</button>
+              </div>
+              <p class="error" id="certificate-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="reason">Reason for ODS <span class="required">*</span></label>
+              <textarea id="reason" name="reason" rows="4" maxlength="1500" placeholder="Enter the reason for applying for On-Duty..." required aria-describedby="reason-error"></textarea>
+              <p class="error" id="reason-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="ods-required">ODS Required (Hours) <span class="required">*</span></label>
+              <div class="unit-input"><input id="ods-required" name="odsRequired" type="number" min="1" max="41" step="1" placeholder="e.g. 2" required aria-describedby="ods-required-error"><span>hours</span></div>
+              <p id="remaining-hint" class="hint"></p><p class="error" id="ods-required-error" aria-live="polite"></p>
+            </div>
+            <div class="date-grid">
+              <div class="field"><label for="from-date">From Date <span class="required">*</span></label><input id="from-date" name="fromDate" type="date" required aria-describedby="from-date-error"><p class="error" id="from-date-error" aria-live="polite"></p></div>
+              <div class="field"><label for="to-date">To Date <span class="required">*</span></label><input id="to-date" name="toDate" type="date" required aria-describedby="to-date-error"><p class="error" id="to-date-error" aria-live="polite"></p></div>
+            </div>
+          </div>
+          <p id="submit-error" class="error" role="alert"></p><div class="form-footer"><button class="button secondary" type="button" data-back="1">Back</button><button class="button primary" type="submit" id="submit-button">Submit ODS Application</button></div>
+        </form>
+
+        </section></div><aside class="support-column" aria-label="Application guidelines">
+        <section class="guidelines">
+          <div class="campus-image">
+            <img src="assets/campus.png" alt="Vignan University academic block">
+            <div class="campus-caption">Vignan University <small>Vadlamudi, Guntur</small></div>
+          </div>
+          <div class="guidelines-content">
+            <h2>Before you apply</h2>
+            <ul class="checklist">
+              <li><span class="check" aria-hidden="true">✓</span><div><strong>Attendance eligibility</strong><p>Maintain attendance above 80%.</p></div></li>
+              <li><span class="check" aria-hidden="true">✓</span><div><strong>Supporting certificate</strong><p>Prepare a JPG, JPEG or PNG image up to 500 KB.</p></div></li>
+              <li><span class="check" aria-hidden="true">✓</span><div><strong>ODS dates</strong><p>Confirm your requested dates and number of hours.</p></div></li>
+            </ul>
+          </div>
+        </section>
+        <div class="notice info demo-notice"><span class="notice-symbol" aria-hidden="true">i</span><p><strong>Privacy notice</strong><br>Use your own student information only. Certificates are stored privately in the local database.</p></div></aside>
+    </div></main>
+<footer class="site-footer"><span>Vignan University · On-Duty Application Portal</span><span>Project implementation · Not an official university service</span></footer><noscript><p class="notice warning">Enable JavaScript to use this portal.</p></noscript></body></html>

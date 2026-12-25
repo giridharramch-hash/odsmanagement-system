@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ODS Application Portal | Vignan University</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/student.css"><link rel="stylesheet" href="css/responsive.css">
+<script src="js/main.js" defer></script><script src="js/application.js" defer></script></head>
+<body data-stage="3"><header class="topbar">
+    <div class="topbar-inner">
+      <div class="service-brand"><span class="brand-mark" aria-hidden="true">V</span><span>VIGNAN UNIVERSITY <small>Student Services</small></span></div>
+      <nav class="student-nav"><a class="admin-link" href="dashboard.html">Dashboard</a><button class="nav-logout" id="student-logout" type="button">Sign out</button></nav></div>
+  </header>
+
+  
+<main class="app-shell"><section class="identity" aria-labelledby="portal-title">
+      <img class="university-logo" src="assets/vignan-logo.png" alt="Vignan's Foundation for Science, Technology and Research university logo">
+      <h1 id="portal-title">On-Duty (ODS) Application Portal</h1>
+      <p>Student ODS Registration and Application System</p>
+    </section>
+
+    <nav class="progress-card" aria-label="Application progress">
+      <div class="progress-meta"><span>Application progress</span><strong id="progress-text">Completed</strong></div>
+      <ol class="steps">
+        <li class="step done"><span class="step-circle">✓</span><span class="step-name">Student Dashboard</span></li>
+        <li class="step done"><span class="step-circle">✓</span><span class="step-name">Student Verification</span></li>
+        <li class="step done"><span class="step-circle">✓</span><span class="step-name">ODS Application</span></li>
+        <li class="step done active" aria-current="step"><span class="step-circle">✓</span><span class="step-name">Submission Complete</span></li>
+      </ol>
+    </nav>
+
+    <div class="dashboard"><div><section class="form-card"><section id="complete" class="stage completion" aria-labelledby="complete-title">
+          <div class="success-icon" aria-hidden="true">✓</div>
+          <h2 id="complete-title" tabindex="-1">Submission Complete</h2>
+          <p>Your ODS application has been submitted successfully. Your application is pending administrator verification.</p>
+          <div class="receipt">
+            <div class="receipt-header"><strong>Application summary</strong><span class="receipt-status">PENDING</span></div>
+            <dl id="receipt-details"></dl>
+          </div>
+          <div class="notice info"><span class="notice-symbol">i</span><p>Keep the reference ID to track your application. The administrator will review the submitted details.</p></div><section class="qr-card" aria-labelledby="qr-title"><div><h2 id="qr-title">Student verification QR code</h2><p>Scan to open your student profile.</p></div><img id="student-qr" src="/api/student/qr.png" alt="Student profile QR code" width="220" height="220"><a id="qr-link" class="button secondary" href="#">Open student profile</a><div class="qr-sharing"><label><input id="share-profile" type="checkbox"> Allow anyone with this QR link to see my registration number, name, course, department and academic year.</label><p class="hint">Off by default. Your password, applications, attendance and certificates are never shared.</p><p id="share-status" class="hint" role="status"></p></div></section><button class="button primary" id="new-application" type="button">Return to Dashboard</button>
+        </section>
+      </section></div><aside class="support-column" aria-label="Application guidelines">
+        <section class="guidelines">
+          <div class="campus-image">
+            <img src="assets/campus.png" alt="Vignan University academic block">
+            <div class="campus-caption">Vignan University <small>Vadlamudi, Guntur</small></div>
+          </div>
+          <div class="guidelines-content">
+            <h2>Before you apply</h2>
+            <ul class="checklist">
+              <li><span class="check" aria-hidden="true">✓</span><div><strong>Attendance eligibility</strong><p>Maintain attendance above 80%.</p></div></li>
+              <li><span class="check" aria-hidden="true">✓</span><div><strong>Supporting certificate</strong><p>Prepare a JPG, JPEG or PNG image up to 500 KB.</p></div></li>
+              <li><span class="check" aria-hidden="true">✓</span><div><strong>ODS dates</strong><p>Confirm your requested dates and number of hours.</p></div></li>
+            </ul>
+          </div>
+        </section>
+        <div class="notice info demo-notice"><span class="notice-symbol" aria-hidden="true">i</span><p><strong>Privacy notice</strong><br>Use your own student information only. Certificates are stored privately in the local database.</p></div></aside>
+    </div></main>
+<footer class="site-footer"><span>Vignan University · On-Duty Application Portal</span><span>Project implementation · Not an official university service</span></footer><noscript><p class="notice warning">Enable JavaScript to use this portal.</p></noscript></body></html>

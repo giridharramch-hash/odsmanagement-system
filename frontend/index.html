@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ODS Application Portal | Vignan University</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/student.css"><link rel="stylesheet" href="css/responsive.css">
+<script src="js/main.js" defer></script><script src="js/student-login.js" defer></script></head>
+<body data-stage="0"><header class="topbar">
+    <div class="topbar-inner">
+      <div class="service-brand"><span class="brand-mark" aria-hidden="true">V</span><span>VIGNAN UNIVERSITY <small>Student Services</small></span></div>
+      <a class="admin-link" href="admin-login.html">Administrator login</a></div>
+  </header>
+
+  
+<main class="app-shell"><section class="identity" aria-labelledby="portal-title">
+      <img class="university-logo" src="assets/vignan-logo.png" alt="Vignan's Foundation for Science, Technology and Research university logo">
+      <h1 id="portal-title">On-Duty (ODS) Application Portal</h1>
+      <p>Student ODS Registration and Application System</p>
+    </section>
+
+    <div class="dashboard"><div><section class="form-card"><form id="student-login" class="stage" novalidate>
+<div class="section-heading"><div class="section-icon" aria-hidden="true">✓</div><div><h2>Student Login</h2><p>Sign in with your registered student account.</p></div></div>
+<div class="fields"><div class="field"><label for="login-registration">Student Registration Number <span class="required">*</span></label><input id="login-registration" autocomplete="username" maxlength="25" required placeholder="Enter registration number"><p id="login-registration-error" class="error" aria-live="polite"></p></div>
+<div class="field"><label for="login-password">Password <span class="required">*</span></label><input type="password" id="login-password" autocomplete="current-password" required placeholder="Enter password"><p id="login-password-error" class="error" aria-live="polite"></p></div></div>
+<p id="login-error" class="error" role="alert"></p><div class="form-footer"><span class="mandatory">Registered students only</span><button class="button primary" type="submit">Sign in</button></div>
+<p class="hint login-help">New student? Ask an administrator to register your account.</p></form>
+
+        </section></div><aside class="support-column" aria-label="Application guidelines">
+        <section class="guidelines">
+          <div class="campus-image">
+            <img src="assets/campus.png" alt="Vignan University academic block">
+            <div class="campus-caption">Vignan University <small>Vadlamudi, Guntur</small></div>
+          </div>
+          <div class="guidelines-content">
+            <h2>Before you apply</h2>
+            <ul class="checklist">
+              <li><span class="check" aria-hidden="true">✓</span><div><strong>Attendance eligibility</strong><p>Maintain attendance above 80%.</p></div></li>
+              <li><span class="check" aria-hidden="true">✓</span><div><strong>Supporting certificate</strong><p>Prepare a JPG, JPEG or PNG image up to 500 KB.</p></div></li>
+              <li><span class="check" aria-hidden="true">✓</span><div><strong>ODS dates</strong><p>Confirm your requested dates and number of hours.</p></div></li>
+            </ul>
+          </div>
+        </section>
+        <div class="notice info demo-notice"><span class="notice-symbol" aria-hidden="true">i</span><p><strong>Privacy notice</strong><br>Use your own student information only. Certificates are stored privately in the local database.</p></div></aside>
+    </div></main>
+<footer class="site-footer"><span>Vignan University · On-Duty Application Portal</span><span>Project implementation · Not an official university service</span></footer><noscript><p class="notice warning">Enable JavaScript to use this portal.</p></noscript></body></html>

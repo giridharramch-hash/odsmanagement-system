@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ODS Application Portal | Vignan University</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/student.css"><link rel="stylesheet" href="css/responsive.css">
+<script src="js/main.js" defer></script><script src="js/student.js" defer></script></head>
+<body data-stage="1"><header class="topbar">
+    <div class="topbar-inner">
+      <div class="service-brand"><span class="brand-mark" aria-hidden="true">V</span><span>VIGNAN UNIVERSITY <small>Student Services</small></span></div>
+      <nav class="student-nav"><a class="admin-link" href="dashboard.html">Dashboard</a><button class="nav-logout" id="student-logout" type="button">Sign out</button></nav></div>
+  </header>
+
+  
+<main class="app-shell"><section class="identity" aria-labelledby="portal-title">
+      <img class="university-logo" src="assets/vignan-logo.png" alt="Vignan's Foundation for Science, Technology and Research university logo">
+      <h1 id="portal-title">On-Duty (ODS) Application Portal</h1>
+      <p>Student ODS Registration and Application System</p>
+    </section>
+
+    <nav class="progress-card" aria-label="Application progress">
+      <div class="progress-meta"><span>Application progress</span><strong id="progress-text">Step 2 of 4</strong></div>
+      <ol class="steps">
+        <li class="step done"><span class="step-circle">✓</span><span class="step-name">Student Dashboard</span></li>
+        <li class="step active" aria-current="step"><span class="step-circle">2</span><span class="step-name">Student Verification</span></li>
+        <li class="step"><span class="step-circle">3</span><span class="step-name">ODS Application</span></li>
+        <li class="step"><span class="step-circle">4</span><span class="step-name">Submission Complete</span></li>
+      </ol>
+    </nav>
+
+    <div class="dashboard"><div><section class="form-card"><form id="verification-form" class="stage" novalidate>
+          <div class="section-heading">
+            <div class="section-icon" aria-hidden="true"><svg viewbox="0 0 24 24"><circle cx="10" cy="7" r="3"></circle><path d="M3 20v-2a6 6 0 0 1 6-6h2m2 5 3 3 5-6"></path></svg></div>
+            <div><h2 tabindex="-1">Student Details Verification</h2><p>Confirm your personal and attendance details.</p></div>
+          </div>
+          <div class="student-strip"><span id="student-registration"></span><span id="student-year"></span></div>
+          <div class="fields">
+            <div class="field">
+              <label for="first-name">Student Name <span class="required">*</span></label>
+              <input id="first-name" name="firstName" readonly type="text" autocomplete="given-name" placeholder="Enter your first name" maxlength="80" required aria-describedby="first-name-error">
+              <p class="error" id="first-name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="ods-used">ODS Used (Hours) <span class="required">*</span></label>
+              <input id="ods-used" name="odsUsed" readonly type="number" min="0" step="1" placeholder="e.g. 0" required aria-describedby="ods-used-error">
+              <p id="allowance-hint" class="hint"></p><p class="error" id="ods-used-error" aria-live="polite"></p>
+            </div>
+            <div class="notice warning"><span class="notice-symbol" aria-hidden="true">!</span><p><strong>NOTE:</strong> Student attendance should be above 80% to apply for ODS.</p></div>
+            <div class="field">
+              <label for="attendance">Attendance Percentage <span class="required">*</span></label>
+              <div class="unit-input"><input id="attendance" name="attendance" type="number" min="0" max="100" step="any" placeholder="e.g. 85.5" required aria-describedby="attendance-error"><span>%</span></div>
+              <p class="error" id="attendance-error" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="form-footer"><button class="button secondary" type="button" data-back="0">Back</button><button class="button primary" type="submit">Next</button></div>
+        </form>
+
+        </section></div><aside class="support-column" aria-label="Application guidelines">
+        <section class="guidelines">
+          <div class="campus-image">
+            <img src="assets/campus.png" alt="Vignan University academic block">
+            <div class="campus-caption">Vignan University <small>Vadlamudi, Guntur</small></div>
+          </div>
+          <div class="guidelines-content">
+            <h2>Before you apply</h2>
+            <ul class="checklist">
+              <li><span class="check" aria-hidden="true">✓</span><div><strong>Attendance eligibility</strong><p>Maintain attendance above 80%.</p></div></li>
+              <li><span class="check" aria-hidden="true">✓</span><div><strong>Supporting certificate</strong><p>Prepare a JPG, JPEG or PNG image up to 500 KB.</p></div></li>
+              <li><span class="check" aria-hidden="true">✓</span><div><strong>ODS dates</strong><p>Confirm your requested dates and number of hours.</p></div></li>
+            </ul>
+          </div>
+        </section>
+        <div class="notice info demo-notice"><span class="notice-symbol" aria-hidden="true">i</span><p><strong>Privacy notice</strong><br>Use your own student information only. Certificates are stored privately in the local database.</p></div></aside>
+    </div></main>
+<footer class="site-footer"><span>Vignan University · On-Duty Application Portal</span><span>Project implementation · Not an official university service</span></footer><noscript><p class="notice warning">Enable JavaScript to use this portal.</p></noscript></body></html>

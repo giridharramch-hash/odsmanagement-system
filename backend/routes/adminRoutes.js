@@ -1,0 +1,17 @@
+const router=require('express').Router();
+const {rateLimit}=require('express-rate-limit');
+const {mutationGuard,requireAdmin}=require('../middleware/authMiddleware');
+const c=require('../controllers/adminController');
+router.use(mutationGuard);
+router.post('/login',rateLimit({windowMs:15*60*1000,limit:8,standardHeaders:'draft-7',legacyHeaders:false,message:{message:'Too many login attempts. Try later.'}}),c.login);
+router.use(requireAdmin);
+router.post('/students',require('../controllers/studentController').register);
+router.post('/logout',c.logout);
+router.get('/dashboard',c.dashboard);
+router.get('/applications',c.list);
+router.get('/applications/:id/certificate',c.certificate);
+router.get('/applications/:id',c.detail);
+router.patch('/applications/:id/approve',c.approve);
+router.patch('/applications/:id/reject',c.reject);
+router.get('/export',c.exportRecords);
+module.exports=router;

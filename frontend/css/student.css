@@ -1,0 +1,33 @@
+.admin-link { color:#e3d3ad; text-decoration:none; font-size:.86rem; font-weight:650; }
+.admin-link:hover { text-decoration:underline; }
+.tracking-card { margin-top:20px; border:1px solid var(--border); background:white; border-radius:var(--radius); padding:24px; box-shadow:var(--shadow); }
+.tracking-card h2 { font-size:1.15rem; color:var(--navy); }
+.tracking-card > p { margin:5px 0 18px; color:var(--muted); font-size:.9rem; }
+.tracking-card .button { margin-top:16px; }
+#track-result { margin-top:12px; font-weight:600; overflow-wrap:anywhere; }
+#submit-error { margin-top:15px; }
+
+/* Small additions use the existing university palette and card styles. */
+.student-nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:flex-end}
+.nav-logout{font-size:.82rem;font-weight:650;background:transparent;color:#fff;border:1px solid #63758e;border-radius:8px;padding:7px 12px}
+.nav-logout:hover{background:#294565}
+.login-help{margin-top:17px}
+.allowance-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
+.allowance-grid>div{background:#f3f6fa;border:1px solid var(--border);border-radius:10px;padding:14px;text-align:center}
+.allowance-grid strong{display:block;font-size:1.45rem;color:var(--navy)}
+.allowance-grid span{font-size:.8rem;color:var(--muted)}
+.history-list{display:grid;gap:8px;margin-top:12px}
+.history-item{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:12px;border:1px solid var(--border);border-radius:8px}
+.history-item strong{font-size:.92rem;overflow-wrap:anywhere}.history-item span{font-size:.83rem;color:var(--muted)}
+.qr-card{margin:22px 0 16px;border:1px solid var(--border);border-radius:12px;background:#f8fafc;padding:22px;text-align:center;display:grid;justify-items:center;gap:12px}
+.qr-card h2{font-size:1.18rem;color:var(--navy)}
+.qr-card p{font-size:.85rem;color:var(--muted)}
+.qr-card img{width:min(220px,100%);height:auto;image-rendering:pixelated;padding:6px;background:white;border:1px solid var(--border);border-radius:8px}
+.qr-sharing{max-width:480px;text-align:left;background:#fff;border:1px solid var(--border);border-radius:8px;padding:12px}
+.qr-sharing label{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;font-weight:600}
+.qr-sharing input{width:18px;height:18px;flex:none;margin:3px 0;accent-color:var(--navy)}
+.qr-sharing .hint{margin:7px 0 0}
+.profile-shell{max-width:680px}
+@media(max-width:450px){.student-nav{gap:8px}.student-nav .admin-link{font-size:.75rem}.nav-logout{padding:6px 8px}.allowance-grid{gap:5px}.allowance-grid>div{padding:9px 4px}.allowance-grid strong{font-size:1.2rem}.allowance-grid span{font-size:.72rem}}
+.qr-sharing input[type=checkbox]{width:18px;min-height:18px;height:18px;padding:0}
+#latest-receipt{margin-top:14px}
