@@ -133,4 +133,5 @@ The original Vignan branding assets remain in frontend/assets. No frameworks are
 - The QR PNG was decoded by a QR decoder and the decoded identifier was matched to the stored student and profile route. A physical phone scan on your personal Wi-Fi was not performed; follow the LAN setup above.
 - All data used in automated tests is fictional and lives in temporary databases. This project does not contain your actual student information.
 #   o d s m a n a g e m e n t - s y s t e m  
+ #   o d s s  
  
